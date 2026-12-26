@@ -1,45 +1,44 @@
 #!/bin/bash
-# check if the directory path is provided if not we stay in the current directory.
+# check if the directory path is provided, if not we stay in the current directory.
 if [ -z "$1" ]; then
     TARGET_DIR="."
 else
     TARGET_DIR="$1"
 fi
-# Recreate test folder as a FOLDER
-mkdir -p test-Folder
-
 
 # check if the directory exist
 if [ ! -d "$TARGET_DIR" ]; then
     echo "Error: directory '$TARGET_DIR' does not exist">&2
     exit 1
-fi
-cd "$TARGET_DIR" || exit 1
+fi 
+# Get the full directory path
+TARGET_DIR="$(cd "$TARGET_DIR" && pwd)" || exit 1
+
+COUNT=0
 
 # Check if the file is an actual regular file
-for file in "ZZTARGET_DIR"/ *; do
-if [ -d "$filename" ] ; then 
-   filename=$(basename "$file")
+for file in "$TARGET_DIR"/*; do
+if [ ! -f "$file" ]; then 
+    continue
 fi 
-        
+
+ filename=$(basename "$file")
+
 # Skip this script itself if it's in the same folder
 if [[ "$filename" = "organiser.sh" ]]; then
   continue
 fi 
 
-# Safe even if the file has spaces
-    mv "$file" "$TARGET_DIR/$category/"
-done 
-
-#Get files with extension abd convert from uppercase to lowercase (making it case-insensitive like .JPG)
+#Get files with extension and convert from uppercase to lowercase (making it case-insensitive like .JPG)
 ext="${filename##*.}"
 ext=$(echo "$ext" | tr '[:upper:]' '[:lower:]')
 
 # Handle files with no extension (so they can be sent to the file "Other")
 if [ -z "$ext" ] || [ "$ext" = "$filename" ]; then
     category="Other"
-# Categorize based on file extension
-case "$ext" in
+else
+    # Categorize based on file extension
+    case "$ext" in
         jpg|jpeg|png|gif|webp)
             category="Images"
             ;;
@@ -62,11 +61,11 @@ case "$ext" in
 fi
 mkdir -p "$TARGET_DIR/$category"
 
-# 6. Never overwrites: appends (1), (2), etc. if name exists
-        destination="$TARGET_DIR/$category/$filename"
+# Never overwrites: appends (1), (2), etc. if name exists
+destination="$TARGET_DIR/$category/$filename"
 if [ -e "$destination" ]; then
     base_name="${filename%.*}"
-    file_ext="$ext"
+    file_ext="${filename##*.}"
             
     if [ -z "$file_ext" ] || [ "$file_ext" = "$filename" ]; then
         file_ext=""
@@ -84,10 +83,15 @@ if [ -e "$destination" ]; then
         destination="$TARGET_DIR/$category/$base_name($i)"
     fi
 fi
+# safe even if the file has space
+mv "$file" "$destination"
+
 #Print output showing the clean move
-     final_name=$(basename "$destination")
-    echo " $filename → $category/$final_name"
-        ((COUNT++))
+final_name=$(basename "$destination")
+echo " $filename → $category/$final_name"
+((COUNT++))
+
+done
 
 echo "Done: $COUNT files moved."
 
