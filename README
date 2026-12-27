@@ -1,6 +1,6 @@
 # bash-Folder-organiser
 
-Bash-folder-organiser built to structure files into different categories and putting them in their folders.
+Bash-folder-organiser built to structure mixed files into different categories and place them in their respective folders.
 
 ## Problem_Statement​
 
@@ -28,21 +28,21 @@ Look at your Downloads folder. Photos, PDFs, installers, ZIP files, CVs, all mix
 
 ## screenshot
 
-![bash script] ![alt text](<asset/image/Screenshot From 2026-11-01 17-36-43.png>)
+![alt text](<Access/Image/Screenshot From 2026-12-27 18-24-00.png>)
 
 ## Features
 
-- Case-Insensitive File Matching
+- Support lowercase and uppercase file extensions
 
-- Non-Recursive Processing
+- Organises files based on their extension
 
-- On-Demand Folder Creation
+- Skips directories and processeses regular files only
 
 - Collision Protection (No Overwriting) 
 
-- Self-Exclusion
+- Creates category folders only when needed
 
-- Execution Logging & Summary
+- Skips the organiser script itself
 
 ## installation and setup
 
@@ -57,16 +57,16 @@ git clone https://github.com/abigailbekwah/bash-Folder-organiser.git
 ## Challenges faces
 
 Heading linter errors
-How to follow the right path of the task
-Runing the codes in the terminal
+How yto understand the project requirements
+Leanrning how to use the correct file paths in the terminal
 Reading the question and interpret it into command in the VS code
 
 ## 📚 what i learnt
 
-How to understand the question better
-I was able to run some few command
-Get to know how to run my codes on the terminal
-Correcting my syntex errors
+How to use Bash commands to organise files
+How to test different file types
+How to handle filanames containing spaces
+Preventing files from being overwritten 
 
 ## Author​
 
@@ -77,4 +77,4 @@ Junior bash developer
 👨🏽‍💻 Email: <abigailbekwah@gmail.com>​
 
 🌍 Based in Cameroon | Open to remote opportunities
-Was able to understand the question at a point
+
