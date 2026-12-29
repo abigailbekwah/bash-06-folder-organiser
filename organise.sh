@@ -20,11 +20,11 @@ COUNT=0
 
 # Check if the file is an actual regular file
 for file in "$TARGET_DIR"/*; do
-if [ ! -f "$file" ]; then 
-    continue
-fi 
+    if [ ! -f "$file" ]; then 
+        continue
+    fi 
 
- filename=$(basename "$file")
+    filename=$(basename "$file")
 
 # Skip this script itself if it's in the same folder
 if [[ "$filename" = "organise.sh" ]]; then
