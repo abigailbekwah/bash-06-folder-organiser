@@ -24,7 +24,7 @@ Look at your Downloads folder. Photos, PDFs, installers, ZIP files, CVs, all mix
 
 - Bash
 - ShellCheck
-- Git & Github
+- Git & GitHub
 
 ## screenshot
 
@@ -33,45 +33,32 @@ Look at your Downloads folder. Photos, PDFs, installers, ZIP files, CVs, all mix
 ## Features
 
 - Support lowercase and uppercase file extensions
-
 - Organises files based on their extension
-
 - Skips directories and processes regular files only
-
 - Collision Protection (No Overwriting) 
-
 - Creates category folders only when needed
-
 - Skips the organise script itself
 
 File Categories
-
 Category
-
 Supported extensions
 
 Images
-
-jpg, jpeg, png, gif, webp
+JPG, JPEG, PNG, GIF, WEBP
 
 Documents
-
 pdf, doc, docx, txt, xlsx, pptx
 
 Audio
-
 mp3, wav, m4a
 
 Video
-
 mp4, mkv, mov
 
 Archives
-
 zip, rar, tar, gz
 
 Other
-
 Files without extensions and unsupported extensions
 
 ## installation and setup
@@ -115,4 +102,3 @@ Junior bash developer
 👨🏽‍💻 Email: <abigailbekwah@gmail.com>​
 
 🌍 Based in Cameroon | Open to remote opportunities
-
