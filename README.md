@@ -36,13 +36,13 @@ Look at your Downloads folder. Photos, PDFs, installers, ZIP files, CVs, all mix
 
 - Organises files based on their extension
 
-- Skips directories and processeses regular files only
+- Skips directories and processes regular files only
 
 - Collision Protection (No Overwriting) 
 
 - Creates category folders only when needed
 
-- Skips the organiser script itself
+- Skips the organise script itself
 
 ## installation and setup
 
@@ -50,8 +50,8 @@ clone the repository
 
 ```bash
 git clone https://github.com/abigailbekwah/bash-Folder-organiser.git
-- chmod +x organiser.sh
-- ./organiser.sh
+- chmod +x organise.sh
+- ./organise.sh
 ```
 
 ## Challenges faces

@@ -25,7 +25,7 @@ fi
  filename=$(basename "$file")
 
 # Skip this script itself if it's in the same folder
-if [[ "$filename" = "organiser.sh" ]]; then
+if [[ "$filename" = "organise.sh" ]]; then
   continue
 fi 
 
