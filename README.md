@@ -35,7 +35,7 @@ Look at your Downloads folder. Photos, PDFs, installers, ZIP files, CVs, all mix
 - Support lowercase and uppercase file extensions
 - Organises files based on their extension
 - Skips directories and processes regular files only
-- Collision Protection (No Overwriting) 
+- Collision Protection (No Overwriting)
 - Creates category folders only when needed
 - Skips the organise script itself
 
@@ -47,16 +47,16 @@ Images
 JPG, JPEG, PNG, GIF, WEBP
 
 Documents
-pdf, doc, docx, txt, xlsx, pptx
+PDF, DOC, DOCX, TXT, XLSX, PPTX
 
 Audio
-mp3, wav, m4a
+MP3, WAV, M4A
 
 Video
-mp4, mkv, mov
+MP4, MKV, MOV
 
 Archives
-zip, rar, tar, gz
+ZIP, RAR, TAR, GZ
 
 Other
 Files without extensions and unsupported extensions
@@ -68,6 +68,7 @@ clone the repository
 ```bash
 git clone https://github.com/abigailbekwah/bash-Folder-organiser.git
 ```
+
 chmod +x organise.sh
 ./organise.sh
 
@@ -82,16 +83,16 @@ Done: 3 files moved
 ## Challenges faces
 
 Heading linter errors
-How yto understand the project requirements
-Leanrning how to use the correct file paths in the terminal
+How to understand the project requirements
+Learning how to use the correct file paths in the terminal
 Reading the question and interpret it into command in the VS code
 
 ## 📚 what i learnt
 
 How to use Bash commands to organise files
 How to test different file types
-How to handle filanames containing spaces
-Preventing files from being overwritten 
+How to handle filnames containing spaces
+Preventing files from being overwritten
 
 ## Author​
 
