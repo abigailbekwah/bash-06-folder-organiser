@@ -44,15 +44,53 @@ Look at your Downloads folder. Photos, PDFs, installers, ZIP files, CVs, all mix
 
 - Skips the organise script itself
 
+File Categories
+
+Category
+
+Supported extensions
+
+Images
+
+jpg, jpeg, png, gif, webp
+
+Documents
+
+pdf, doc, docx, txt, xlsx, pptx
+
+Audio
+
+mp3, wav, m4a
+
+Video
+
+mp4, mkv, mov
+
+Archives
+
+zip, rar, tar, gz
+
+Other
+
+Files without extensions and unsupported extensions
+
 ## installation and setup
 
 clone the repository
 
 ```bash
 git clone https://github.com/abigailbekwah/bash-Folder-organiser.git
-- chmod +x organise.sh
-- ./organise.sh
 ```
+chmod +x organise.sh
+./organise.sh
+
+Example Output
+
+Organising /home/user/Downloads...
+ photo.JPG            → Images/photo.JPG
+ report.pdf           → Documents/report.pdf
+ music.mp3            → Audio/music.mp3
+Done: 3 files moved
 
 ## Challenges faces
 

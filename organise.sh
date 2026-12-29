@@ -14,6 +14,8 @@ fi
 # Get the full directory path
 TARGET_DIR="$(cd "$TARGET_DIR" && pwd)" || exit 1
 
+echo "Organising $TARGET_DIR..."
+
 COUNT=0
 
 # Check if the file is an actual regular file
@@ -88,12 +90,12 @@ mv "$file" "$destination"
 
 #Print output showing the clean move
 final_name=$(basename "$destination")
-echo " $filename → $category/$final_name"
+printf " %-20s → %s/%s\n" "$filename" "$category" "$final_name"
 ((COUNT++))
 
 done
 
-echo "Done: $COUNT files moved."
+echo "Done: $COUNT files moved"
 
 
 
